@@ -1,0 +1,27 @@
+# Q7:
+# HDFS Operations:
+# 1. Create a file in local environment
+# 2. Display content of file
+# 3. Move (upload) file to Hadoop (HDFS)
+# 4. Verify file in HDFS
+# 5. Display file content from HDFS
+
+# ------------------------------------------------------
+# 1. Create file in local system
+echo "Welcome to Hadoop Lab" > sample.txt
+
+# ------------------------------------------------------
+# 2. Display content of file
+cat sample.txt
+
+# ------------------------------------------------------
+# 3. Move file to HDFS
+hdfs dfs -put sample.txt /hadooplab/
+
+# ------------------------------------------------------
+# 4. Verify file in HDFS
+hdfs dfs -ls /hadooplab/
+
+# ------------------------------------------------------
+# 5. Display file content from HDFS
+hdfs dfs -cat /hadooplab/sample.txt
